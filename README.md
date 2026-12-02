@@ -87,6 +87,7 @@ Vibe-coding as a practice isn't the worst thing so long as you take responsibili
   - [`GitHub Readme Stats`](https://github.com/stats-organization/github-readme-stats-action)  
   - [`Skill Icons`](https://skillicons.dev)
   - [`Roblox`](https://www.roblox.com/users/798440211)
+  - [`Website (SOON)`](https://simplykatt.dev)
 
 </details>
 
