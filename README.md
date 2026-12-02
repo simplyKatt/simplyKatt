@@ -31,7 +31,7 @@ Vibe-coding as a practice isn't the worst thing so long as you take responsibili
 - ~~[`Bot Maker's Toolkit`] - An App built on GameMaker & Node.js that allows users to create and manage Discord bots via Discord.js.~~
 
 #### 📚 Hobby Projects
-- [`LocalMatter`] - A completely self-hosted Matter device controller that can be run locally or connected to a Google/Apple home
+- [`LocalMatter`] - A completely self-hosted Matter device controller that can be run locally or connected to a Google/Apple home **(On Hold)**
    - [`AntiMatter`] - The web-based dashboard for the application and home management utility
    - [`AntiGravity`] - The C#-based dashboard for the app and the home utility, plus some exclusive features
 - [`LIFX-Testing`](https://github.com/simplyKatt/LIFX-LAN-Client-Node) - Testing package I made to better manage lights in a way that works and runs locally, and supports all the core features of the app.
@@ -40,8 +40,8 @@ Vibe-coding as a practice isn't the worst thing so long as you take responsibili
 #### 🛠️ General Projects
 - [`Nirmini.dev`](https://nirmini.dev) - Website for my development group, Nirmini, or more formally, Nirmini Development.
 - [`Nirmini API`](https://api.nirmini.dev) - Cloudflare Pages-based API created in TypeScript and JavaScript that handles everything API for Nirmini.
-- [`Nirmini Devs Platform`](https://platform.nirmini.dev) - A Cloudflare Page that uses React.js so devs can read documentation, test APIs, and manage accounts.
-- [`BetterYTPlaylists`] - A project to create a better YT Playlist widget within WordPress, created in PHP.
+- [`Nirmini Devs Platform`](https://platform.nirmini.dev) - Nirmini's centralized hub for users that connects them with services, documentation, and more.
+- [`BetterYTPlaylists`] - A project to create a better YT Playlist widget within WordPress, created in PHP. **(On Hold)**
 
 #### 🖊️ Pentests (Completed and planned/in-progress)
 - I do things to try and make things safer for other people and for the greater good; as such, most of my work involving pentests is covered under RDPs, so I don't typically list things.
