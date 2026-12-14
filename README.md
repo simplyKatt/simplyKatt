@@ -36,7 +36,7 @@ Vibe-coding as a practice isn't the worst thing so long as you take responsibili
    - [`AntiGravity`] - The C#-based dashboard for the app and the home utility, plus some exclusive features
 - [`LIFX-Testing`](https://github.com/simplyKatt/LIFX-LAN-Client-Node) - Testing package I made to better manage lights in a way that works and runs locally, and supports all the core features of the app.
 - [Agenda for Canvas](https://github.com/simplyKatt/Agenda-for-Canvas) - A simple extension to add support to sync assignments, quizzes, and more into Google Tasks along with other productivity tools. (On hold)
-- [Steam-Rust-Wrapper](#) - A Steam client wrapper written in Rust to try and bring some additional performance to the Steam client. (Not associated w/ Valve) Also a project to help me learn Rust w/o any AI involvement.
+- [`Steam-Rust-Wrapper`](https://github.com/simplyKatt/Steam-Rust-Wrapper) - A Steam client wrapper written in Rust to try and bring some additional performance to the Steam client. (Not associated w/ Valve) Also a project to help me learn Rust w/o any AI involvement.
 
 #### 🛠️ General Projects
 - [`Nirmini.dev`](https://nirmini.dev) - Website for my development group, Nirmini, or more formally, Nirmini Development.
