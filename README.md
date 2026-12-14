@@ -63,7 +63,7 @@ Vibe-coding as a practice isn't the worst thing so long as you take responsibili
 ### Tools
 [![Blender, Docker, DotNET, Electron, Express, Git, Adobe Illustrator, Kubernetes, MySQL, NPM, Photoshop, Premiere Pro, React, Roblox Studio, Sentry, Unity, Unreal Engine, Vim, VSCode, Vue, CF Wokers, Gamemaker, Android Studio, Vite, Powershell](https://skillicons.dev/icons?i=blender,docker,dotnet,electron,express,git,ai,kubernetes,mysql,nodejs,npm,ps,pr,react,regex,robloxstudio,sentry,unity,unreal,vim,vscode,vue,workers,gamemakerstudio,androidstudio,vite,powershell&perline=14&theme=dark)](#)
 ### Platforms
-[![Azure, Bitbucket, Cloudflare, Codepen, Discord, Discord.js, Firebase, Figma, GCP, GitHub, Gitlab, Linux, Windows, CF Workers, Linux Mint, Arch Linux, Ubuntu, Vercel, Kali](https://skillicons.dev/icons?i=azure,bitbucket,cloudflare,codepen,discord,discordjs,firebase,figma,gcp,github,gitlab,linux,windows,workers,mint,arch,ubuntu,vercel,kali&perline=18&theme=dark)](#)
+[![Azure, Bitbucket, Cloudflare, Codepen, Discord, Discord.js, Firebase, Figma, GCP, GitHub, Gitlab, Linux, Windows, CF Workers, Linux Mint, Arch Linux, Ubuntu, Vercel, Kali, Twitter](https://skillicons.dev/icons?i=azure,bitbucket,cloudflare,codepen,discord,discordjs,firebase,figma,gcp,github,gitlab,linux,windows,workers,mint,arch,ubuntu,vercel,kali,twitter&perline=10&theme=dark)](#)
 ### Learning/Want To Learn
 [![Astro, Nix. Ruby, Rust](https://skillicons.dev/icons?i=astro,nix,ruby,rust&perline=15&theme=dark)](#)
 
