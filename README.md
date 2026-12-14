@@ -65,7 +65,7 @@ Vibe-coding as a practice isn't the worst thing so long as you take responsibili
 ### Platforms
 [![Azure, Bitbucket, Cloudflare, Codepen, Discord, Discord.js, Firebase, Figma, GCP, GitHub, Gitlab, Linux, Windows, CF Workers, Linux Mint, Arch Linux, Ubuntu, Vercel, Kali](https://skillicons.dev/icons?i=azure,bitbucket,cloudflare,codepen,discord,discordjs,firebase,figma,gcp,github,gitlab,linux,windows,workers,mint,arch,ubuntu,vercel,kali&perline=18&theme=dark)](#)
 ### Learning/Want To Learn
-[![Astro, Nix. Ruby, Rust](https:/skillicons.dev/icons?i=astro,nix,ruby,rust&perline=15&theme=dark)](#)
+[![Astro, Nix. Ruby, Rust](https://skillicons.dev/icons?i=astro,nix,ruby,rust&perline=15&theme=dark)](#)
 
 
 ## Other Stuff
